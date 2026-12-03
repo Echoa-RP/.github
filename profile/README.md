@@ -1,6 +1,6 @@
 # Echoa
 
-**Consultoria de dados em Ribeirão Preto.** A gente transforma dados espalhados em decisões claras, com engenharia de dados, BI, governança e IA aplicada.
+**Consultoria de dados em Ribeirão Preto.** Nos transformamos dados espalhados em decisões claras, com engenharia de dados, BI, governança e IA aplicada.
 
 🌐 [echoa.eco.br](https://echoa.eco.br) · ✉️ echoarp1@gmail.com
 

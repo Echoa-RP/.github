@@ -1,0 +1,57 @@
+name: Briefing de projeto
+description: Tudo o que o cliente pediu, antes de começar a construir
+title: "Briefing: "
+labels: ["briefing"]
+body:
+  - type: input
+    id: cliente
+    attributes:
+      label: Cliente
+      description: Nome da empresa ou pessoa e quem trouxe o contato
+    validations:
+      required: true
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que o site precisa resolver? Vender, agendar, mostrar portfólio, captar contato...
+    validations:
+      required: true
+  - type: textarea
+    id: paginas
+    attributes:
+      label: Páginas e funcionalidades
+      description: Lista das páginas e do que cada uma precisa ter (formulário, WhatsApp, agenda, catálogo...)
+  - type: textarea
+    id: identidade
+    attributes:
+      label: Identidade visual
+      description: Logo, cores, fontes, fotos que o cliente já tem
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências
+      description: Sites que o cliente gosta (links) e o que gosta em cada um
+  - type: input
+    id: dominio
+    attributes:
+      label: Domínio e hospedagem
+      description: Já tem domínio? Onde?
+  - type: input
+    id: prazo
+    attributes:
+      label: Prazo
+  - type: input
+    id: orcamento
+    attributes:
+      label: Orçamento combinado
+  - type: textarea
+    id: contato
+    attributes:
+      label: Contato do cliente
+      description: Quem decide e como falar com essa pessoa
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Anexos e observações
+      description: Arraste prints, áudios transcritos, PDFs e qualquer coisa a mais aqui

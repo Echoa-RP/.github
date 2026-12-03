@@ -1,0 +1,23 @@
+name: Tarefa
+description: Uma entrega pequena, que vira uma branch e um PR
+labels: ["tarefa"]
+body:
+  - type: textarea
+    id: spec
+    attributes:
+      label: O que fazer (spec curta)
+      description: O problema, a solução esperada e o que fica de fora
+    validations:
+      required: true
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critérios de aceite
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: input
+    id: briefing
+    attributes:
+      label: Briefing ou issue relacionada
+      placeholder: "#1"

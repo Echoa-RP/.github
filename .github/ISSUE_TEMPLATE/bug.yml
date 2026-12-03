@@ -1,0 +1,23 @@
+name: Bug
+description: Algo quebrado ou diferente do esperado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. Abrir ...\n2. Clicar em ..."
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints, link e navegador/celular
